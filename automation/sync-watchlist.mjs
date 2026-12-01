@@ -8,7 +8,7 @@ const snapshotUrl = `${origin}data/watchlist.json`;
 const updatesUrl = `${origin}data/market-updates.json`;
 const destination = new URL('../watchlist/', import.meta.url);
 const files = [
-  'index.html',
+  // The custom-domain homepage is a local watchlist-only view, not a Pulse mirror.
   'styles.css',
   'app.js',
   'display.mjs',
@@ -27,11 +27,6 @@ const files = [
   'crypto/index.html',
 ];
 const pages = {
-  'index.html': {
-    og: origin,
-    canonical: home,
-    required: ['data-data-url="data/watchlist.json"', 'data-update-url="data/market-updates.json"'],
-  },
   'stocks/index.html': {
     og: `${origin}stocks/`,
     canonical: `${home}stocks/`,
