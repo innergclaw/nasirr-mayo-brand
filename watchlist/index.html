@@ -5,14 +5,19 @@
 <title>Watchlist | INNERG INTEL</title>
 <meta name="description" content="Browse the INNERG INTEL watchlist by ticker, name, or sector.">
 <link rel="canonical" href="https://nasirr.innergintel.study/watchlist/">
+<meta name="theme-color" content="#F3EBDD">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=style-a-1" />
 <style>
-:root{font:100%/1.5 system-ui,sans-serif;color:#221f1d;background:#faf9f6;--rule:#d8d4cc;--red:#913a2b}*{box-sizing:border-box}body{margin:0}main,header,footer{width:min(58rem,92%);margin:auto}header{padding:1rem 0;border-bottom:1px solid var(--rule)}a{color:inherit;text-underline-offset:.25em}header a{font-weight:750;text-decoration:none}h1{font:600 clamp(2.8rem,8vw,5rem)/1 Georgia,serif;letter-spacing:-.04em;margin:2.5rem 0 .65rem}#stamp,footer{color:#5e5853}.filters{display:flex;gap:1rem;margin:1.6rem 0;flex-wrap:wrap}label{display:grid;gap:.35rem;font-weight:600;flex:1;min-width:min(100%,13rem)}input,select,button{font:inherit;color:inherit;background:white;border:1px solid #9e9992;border-radius:6px;padding:.6rem .8rem;min-width:0}button{cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:3px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:.75rem .35rem;border-bottom:1px solid var(--rule)}th{font-size:.9rem}th:first-child,td:first-child{text-align:left}td:first-child span{display:block;font-size:.85rem;color:#5e5853;overflow-wrap:anywhere}td:not(:first-child){white-space:nowrap}.positive{color:#226141}.negative{color:#923a2f}footer{margin:2rem auto;padding-bottom:2rem;font-size:.85rem}#count{font-size:.9rem}button[hidden],table[hidden]{display:none}
+main{max-width:76rem;margin:auto}table{width:100%;border-collapse:collapse;background:var(--sheet);font:1rem/1.4 var(--mono);font-variant-numeric:tabular-nums}td,th{padding:.75rem clamp(.4rem,2vw,1rem);text-align:right;border-bottom:1px solid var(--line)}thead{background:var(--ink);color:var(--cream)}th:first-child,td:first-child{text-align:left}td:first-child span{display:block;color:var(--muted);font-size:.875rem;overflow-wrap:anywhere}td:not(:first-child){white-space:nowrap}td b{font:900 1.2rem var(--display)}#stamp{font: .875rem/1.5 var(--mono);color:var(--muted)}
 </style></head>
 <body data-data-url="https://innergclaw.github.io/innerg-watchlist/data/watchlist.json">
-<header><a href="/">INNERG INTEL</a></header><main id="sectors"><h1>Watchlist</h1>
+<header class="site-header"><a class="seal" href="/" aria-label="InnerG Intel home"><img src="https://pulse.innergintel.study/assets/seal-320.jpg" width="56" height="56" alt=""></a><p class="brand">INNERG <b>PULSE</b></p></header><main id="sectors" class="sectors"><h1>Watchlist</h1>
 <p id="stamp">Loading the latest snapshot…</p>
 <div class="filters"><label>Search assets<input type="search" id="search" placeholder="Ticker or name" autocomplete="off"></label><label>Sector<select id="sector"><option value="all">All sectors</option></select></label></div>
-<p id="count" role="status"></p><button id="retry" hidden>Retry</button>
+<p id="count" class="section-note" role="status"></p><button id="retry" hidden>Retry</button>
 <table hidden aria-label="Watchlist prices and daily price changes"><thead><tr><th scope="col">Asset</th><th scope="col">Price</th><th scope="col">1 day</th></tr></thead><tbody></tbody></table>
 <noscript><a href="https://innergclaw.github.io/innerg-watchlist/data/watchlist.json">View the public watchlist data</a></noscript>
 </main><footer>Prices may be delayed. For research and education only.</footer>
