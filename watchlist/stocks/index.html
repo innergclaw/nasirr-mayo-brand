@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#F3EBDD" />
-  <meta name="description" content="INNERG Market Pulse stock view. Explore tracked stocks, ETFs, mutual funds, charts, prices, and weekly moves without crypto mixed in." />
+  <meta name="description" content="INNERG Market Pulse stock view. Explore tracked stock prices, charts, and weekly moves." />
   <title>Stocks | INNERG Market Pulse</title>
   <meta property="og:title" content="Stocks | INNERG Market Pulse" />
-  <meta property="og:description" content="A focused view of the INNERG stock, ETF, and mutual-fund watchlist." />
+  <meta property="og:description" content="A focused view of the INNERG stock watchlist." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nasirr.innergintel.study/watchlist/stocks/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -27,13 +27,12 @@
   </header>
   <main>
     <section class="hero market-view-hero" aria-labelledby="page-title">
-      <div><p class="eyebrow">Focused market view</p><h1 id="page-title">Stocks</h1><p class="hero-copy">Stocks, ETFs, and funds. No crypto mixed in.</p><p class="intro">Use this desk when you want the public-market watchlist, weekly leaders, and interactive charts in one place.</p></div>
+      <div><p class="eyebrow">Focused market view</p><h1 id="page-title">Stocks</h1><p class="hero-copy">Price charts for the stocks on our watchlist.</p><p class="intro">Use this desk when you want the public-market watchlist, weekly leaders, and interactive charts in one place.</p></div>
       <div class="snapshot-clock"><span id="market-state">loading prices</span><strong id="snapshot-time">Please wait</strong><small>prices update regularly and may be delayed.</small><button id="refresh" type="button">Refresh data</button></div>
     </section>
     <nav class="market-view-nav" aria-label="Choose a market view">
-      <a href="../"><span>All Markets</span><small>Stocks, funds, and crypto</small></a>
-      <a href="./" aria-current="page"><span>Stocks</span><small>Stocks, ETFs, and funds</small></a>
-      <a href="../crypto/"><span>Crypto</span><small>Digital assets only</small></a>
+      <a href="../"><span>Watchlist</span><small>All tracked stocks</small></a>
+      <a href="./" aria-current="page"><span>Stock charts</span><small>Prices and weekly moves</small></a>
     </nav>
     <section class="pulse" id="weekly-mover" aria-labelledby="pulse-title">
       <div class="section-heading"><div><p class="eyebrow">Stock-side leader</p><h2 id="pulse-title">What moved this week.</h2></div><a href="#sectors">Explore all stocks</a></div>
@@ -51,7 +50,7 @@
       <details class="guide"><summary>How to read the numbers</summary><p><strong>1 day</strong> compares the latest price with the prior session close. <strong>1 week</strong> and <strong>30 days</strong> compare it with the available close on or before that date. These are price changes, not returns including dividends.</p><p>Prices can be delayed. The update time shows when the site refreshed, not when each trade occurred.</p></details>
       <p id="results-status" class="section-note" role="status"></p>
       <div id="sector-list"></div>
-      <noscript><p>Enable JavaScript to explore charts, or <a href="https://innergclaw.github.io/innerg-watchlist/data/watchlist.json">download the public data</a>.</p></noscript>
+      <noscript>Enable JavaScript to load the stock charts.</noscript>
     </section>
   </main>
   <footer>

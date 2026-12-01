@@ -18,16 +18,15 @@ main{max-width:76rem;margin:auto}table{width:100%;border-collapse:collapse;backg
 <a class="skip-link" href="#sectors">Skip to watchlist</a>
 <header class="site-header"><a class="seal" href="/" aria-label="InnerG Intel home"><img src="https://pulse.innergintel.study/assets/seal-320.jpg" width="56" height="56" alt=""></a><p class="brand">INNERG <b>PULSE</b></p><a href="/innerg-id/">Member Hub</a></header>
 <nav class="market-view-nav" aria-label="Choose a market view">
-  <a href="./" aria-current="page"><span>All Markets</span><small>Stocks, funds, and crypto</small></a>
-  <a href="stocks/"><span>Stocks</span><small>Stocks, ETFs, and funds</small></a>
-  <a href="crypto/"><span>Crypto</span><small>Digital assets only</small></a>
+  <a href="./" aria-current="page"><span>Watchlist</span><small>All tracked stocks</small></a>
+  <a href="stocks/"><span>Stock charts</span><small>Prices and weekly moves</small></a>
 </nav>
 <main id="sectors" class="sectors"><h1>Watchlist</h1>
 <p id="stamp">Loading the latest snapshot…</p>
 <div class="filters"><label>Search assets<input type="search" id="search" placeholder="Ticker or name" autocomplete="off"></label><label>Sector<select id="sector"><option value="all">All sectors</option></select></label></div>
 <p id="count" class="section-note" role="status"></p><button id="retry" hidden>Retry</button>
 <table hidden aria-label="Watchlist prices and daily price changes"><thead><tr><th scope="col">Asset</th><th scope="col">Price</th><th scope="col">1 day</th></tr></thead><tbody></tbody></table>
-<noscript><a href="https://innergclaw.github.io/innerg-watchlist/data/watchlist.json">View the public watchlist data</a></noscript>
+<noscript>Enable JavaScript to load the stock watchlist.</noscript>
 </main><footer>Prices may be delayed. For research and education only.</footer>
 <script type="module">
 import {filterAssets,escapeHTML as esc,money,percent,tone} from './display.mjs';
@@ -35,7 +34,7 @@ const $ = s => document.querySelector(s);
 let assets=[];
 function render(){
  const rows=filterAssets(assets,$('#search').value,$('#sector').value);
- $('#count').textContent=rows.length ? rows.length+' of '+assets.length+' assets' : 'No matches. Try another ticker or sector.';
+ $('#count').textContent=rows.length ? rows.length+' of '+assets.length+' stocks' : 'No matches. Try another ticker or sector.';
  $('table').hidden=!rows.length;
  $('tbody').innerHTML=rows.map(a=>'<tr><td><b>'+esc(a.symbol)+'</b><span>'+esc(a.name)+'</span></td><td>'+esc(money(a.price,a.currency))+'</td><td class="'+tone(a.returns?.day)+'">'+percent(a.returns?.day)+'</td></tr>').join('');
 }
@@ -45,9 +44,10 @@ async function load(){
  const r=await fetch(document.body.dataset.dataUrl,{cache:'no-store'});if(!r.ok)throw Error();
  const d=await r.json();const date=new Date(d.generatedAt);if(!Array.isArray(d.assets)||!d.assets.length||!Array.isArray(d.sectors)||!Number.isFinite(+date))throw Error();
  const selection=$('#sector').value;
- $('#sector').replaceChildren(new Option('All sectors','all'),...d.sectors.map(s=>new Option(s.name,s.id)));
- $('#sector').value=d.sectors.some(s=>s.id===selection)?selection:'all';
- assets=d.assets;
+ assets=d.assets.filter(a=>a.assetType==='Stock');
+ const sectors=d.sectors.filter(s=>assets.some(a=>a.sector===s.id));
+ $('#sector').replaceChildren(new Option('All sectors','all'),...sectors.map(s=>new Option(s.name,s.id)));
+ $('#sector').value=sectors.some(s=>s.id===selection)?selection:'all';
  $('#stamp').textContent='Snapshot: '+date.toLocaleString('en-US',{dateStyle:'medium',timeStyle:'short',timeZone:'America/New_York'})+' ET'+(Date.now()-date>48*3600000?' · Prices may be out of date.':'');
  render();
  }catch{ $('#count').textContent=assets.length?'Refresh unavailable. Showing the previous snapshot.':'Could not load the watchlist.';if(!assets.length)$('#stamp').textContent='Prices unavailable';$('#retry').hidden=false;}

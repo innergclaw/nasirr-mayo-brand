@@ -23,8 +23,7 @@ const files = [
   'watchlist-chart.mjs',
   'hub-nav.js',
   'hub-nav.css',
-  'stocks/index.html',
-  'crypto/index.html',
+  // Custom-domain route HTML is maintained locally (including the legacy redirect).
 ];
 const pages = {
   'stocks/index.html': {
@@ -69,6 +68,8 @@ const results = await Promise.all(files.map(async file => {
   if (file === 'app.js') {
     const contract = "const DATA_URL = document.body?.dataset.dataUrl || 'data/watchlist.json';";
     requireText(content, contract, 'Data source contract');
+    requireText(content, '    renderSnapshot(data);', 'Stock view data contract');
+    content = content.replace('    renderSnapshot(data);', "    if (VIEW === 'stocks') { data.assets = data.assets.filter(a=>a.assetType==='Stock'); data.sectors = data.sectors.filter(s=>data.assets.some(a=>a.sector===s.id)); delete data.leadersByView; }\n    renderSnapshot(data);");
     content = content.replace(contract, `const DATA_URL = document.body?.dataset.dataUrl || '${snapshotUrl}';`);
   }
   if (file === 'market-update.mjs') {
