@@ -1,90 +1,90 @@
 {
-  "marketDate": "2026-12-01",
-  "generatedAt": "2026-12-02T02:22:36.875303Z",
+  "marketDate": "2026-12-02",
+  "generatedAt": "2026-12-02T17:41:09.371713Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
-      "symbol": "CECO",
-      "name": "CECO Environmental",
-      "sector": "industrials",
-      "price": 54.67,
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "sector": "ai-compute",
+      "price": 16.4599,
       "currency": "USD",
-      "changePercent": 7.3434
-    },
-    {
-      "symbol": "HOOD",
-      "name": "Robinhood Markets",
-      "sector": "platforms",
-      "price": 73.83,
-      "currency": "USD",
-      "changePercent": 6.5214
+      "changePercent": 4.3086
     },
     {
       "symbol": "CRWV",
       "name": "CoreWeave",
       "sector": "ai-compute",
-      "price": 51.03,
+      "price": 52.8501,
       "currency": "USD",
-      "changePercent": 6.4012
+      "changePercent": 3.5667
     },
     {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "sector": "ai-compute",
-      "price": 153.67,
+      "symbol": "NTR",
+      "name": "Nutrien",
+      "sector": "materials",
+      "price": 69.76,
       "currency": "USD",
-      "changePercent": 6.0305
+      "changePercent": 2.5129
     },
     {
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "sector": "ai-compute",
-      "price": 15.78,
+      "symbol": "HOOD",
+      "name": "Robinhood Markets",
+      "sector": "platforms",
+      "price": 75.5,
       "currency": "USD",
-      "changePercent": 5.9772
+      "changePercent": 2.262
+    },
+    {
+      "symbol": "MTDR",
+      "name": "Matador Resources",
+      "sector": "energy",
+      "price": 51.385,
+      "currency": "USD",
+      "changePercent": 1.4111
     }
   ],
   "losers": [
     {
-      "symbol": "CANE",
-      "name": "Teucrium Sugar Fund",
-      "sector": "materials",
-      "price": 11.03,
+      "symbol": "ASST",
+      "name": "Strive",
+      "sector": "platforms",
+      "price": 14.6,
       "currency": "USD",
-      "changePercent": -2.2163
+      "changePercent": -5.8065
     },
     {
-      "symbol": "EMN",
-      "name": "Eastman Chemical",
-      "sector": "materials",
-      "price": 60.95,
+      "symbol": "OPEN",
+      "name": "Opendoor Technologies",
+      "sector": "platforms",
+      "price": 1.16,
       "currency": "USD",
-      "changePercent": -1.5824
+      "changePercent": -2.1097
     },
     {
-      "symbol": "OLN",
-      "name": "Olin Corporation",
-      "sector": "materials",
-      "price": 16.95,
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "sector": "ai-compute",
+      "price": 176.28,
       "currency": "USD",
-      "changePercent": -1.4535
+      "changePercent": -1.7829
     },
     {
-      "symbol": "HAFN",
-      "name": "Hafnia Limited",
-      "sector": "energy",
-      "price": 9.02,
+      "symbol": "STM",
+      "name": "STMicroelectronics",
+      "sector": "ai-compute",
+      "price": 42.76,
       "currency": "USD",
-      "changePercent": -0.9879
+      "changePercent": -1.6559
     },
     {
-      "symbol": "LYB",
-      "name": "LyondellBasell Industries",
-      "sector": "materials",
-      "price": 56.97,
+      "symbol": "ALGT",
+      "name": "Allegiant Travel",
+      "sector": "industrials",
+      "price": 95.19,
       "currency": "USD",
-      "changePercent": -0.7145
+      "changePercent": -1.2654
     }
   ],
   "sources": [
