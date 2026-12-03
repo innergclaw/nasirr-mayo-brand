@@ -20,10 +20,22 @@ function assetRow(asset) {
   return `<article class="asset-row" id="asset-${esc(asset.symbol)}"><div class="asset-row-id"><h4>${esc(asset.symbol)}</h4><p>${esc(asset.name)}</p><div class="asset-tags" aria-label="Asset classification">${assetTags(asset)}</div></div><strong class="price">${money(asset.price, asset.currency)}</strong><dl class="returns">${[['1 day','day'],['1 week','week'],['30 days','month']].map(([label,key])=>`<div><dt>${label}</dt><dd class="${tone(asset.returns?.[key])}">${percent(asset.returns?.[key])}</dd></div>`).join('')}</dl><button type="button" class="row-chart" data-chart-symbol="${esc(asset.symbol)}" aria-pressed="${charted}" aria-label="Show ${esc(asset.symbol)} on the chart">${charted?'On chart':'Chart'}</button><details class="ranges" data-symbol="${esc(asset.symbol)}"><summary>Daily &amp; 52-week ranges</summary><dl>${[['Day low','dayLow'],['Day high','dayHigh'],['52-week low','yearLow'],['52-week high','yearHigh']].map(([label,key])=>`<div><dt>${label}</dt><dd>${money(asset[key],asset.currency)}</dd></div>`).join('')}</dl><p>${Number(asset.historySessions) || 0} daily data points available.</p></details></article>`;
 }
 
+const EMPTY_VIEW_COPY = {
+  crypto: 'No crypto assets are on the watchlist right now. Open All Markets or Stocks to see everything being tracked.',
+  stocks: 'No stocks are on the watchlist right now. Open All Markets to see everything being tracked.',
+  all: 'No assets are on the watchlist right now. Check back soon.'
+};
+const emptyViewMarkup = () => `<p class="empty-state" role="status">${esc(EMPTY_VIEW_COPY[VIEW]||EMPTY_VIEW_COPY.all)}</p>`;
+
 function renderAssets() {
   if (!snapshot) return;
   const openRanges = new Set([...document.querySelectorAll('.ranges[open]')].map(el=>el.dataset.symbol));
   const scopedAssets = assetsForView(snapshot.assets,VIEW);
+  if (!scopedAssets.length) {
+    document.querySelector('#results-status').textContent = '0 assets on this view';
+    document.querySelector('#sector-list').innerHTML = emptyViewMarkup();
+    return;
+  }
   const category = chartSelection.category || 'all';
   const assets = filterAssets(scopedAssets, search.value, category, sort.value);
   document.querySelector('#results-status').textContent = `${assets.length} of ${scopedAssets.length} assets shown`;
@@ -52,6 +64,14 @@ function renderSnapshot(data) {
   const scopedAssets = assetsForView(data.assets,VIEW);
   const scopedSectors = data.sectors.filter(sector=>scopedAssets.some(asset=>asset.sector===sector.id));
   document.querySelector('#asset-count').textContent = `${scopedAssets.length} assets / ${scopedSectors.length} ${scopedSectors.length===1?'sector':'sectors'} / Free access`;
+  if (!scopedAssets.length) {
+    document.querySelector('#asset-count').textContent = 'No assets on this view yet';
+    document.querySelector('#leader-grid').innerHTML = emptyViewMarkup();
+    chartRoot.innerHTML = emptyViewMarkup();
+    chartSelection = {category:'all',symbols:[]};
+    renderAssets();
+    return;
+  }
   document.querySelector('#leader-grid').innerHTML = weeklyMoversMarkup(scopedAssets,{view:VIEW,publicLeaders:data.leadersByView?.[VIEW]});
   bindCharts(scopedAssets, document.querySelector('#leader-grid'));
   const first = !chartSelection.symbols.length;
