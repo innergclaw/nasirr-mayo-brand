@@ -1,6 +1,6 @@
 {
   "marketDate": "2026-12-03",
-  "generatedAt": "2026-12-03T21:10:42.708393Z",
+  "generatedAt": "2026-12-03T21:40:30.436740Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
@@ -8,17 +8,17 @@
       "symbol": "ZCSH",
       "name": "The Zcash ETF",
       "sector": "core-funds",
-      "price": 24.665,
+      "price": 24.58,
       "currency": "USD",
-      "changePercent": 16.8957
+      "changePercent": 16.4929
     },
     {
       "symbol": "NET",
       "name": "Cloudflare",
       "sector": "platforms",
-      "price": 373.66,
+      "price": 373.65,
       "currency": "USD",
-      "changePercent": 13.2372
+      "changePercent": 13.2341
     },
     {
       "symbol": "CIBR",
@@ -82,9 +82,9 @@
       "symbol": "MTDR",
       "name": "Matador Resources",
       "sector": "energy",
-      "price": 48.5,
+      "price": 48.49,
       "currency": "USD",
-      "changePercent": -3.9033
+      "changePercent": -3.9231
     }
   ],
   "sources": [
