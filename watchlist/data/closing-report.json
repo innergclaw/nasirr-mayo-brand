@@ -1,6 +1,6 @@
 {
-  "marketDate": "2026-12-03",
-  "generatedAt": "2026-12-03T21:40:30.436740Z",
+  "marketDate": "2026-12-04",
+  "generatedAt": "2026-12-04T21:36:09.966043Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
@@ -8,83 +8,83 @@
       "symbol": "ZCSH",
       "name": "The Zcash ETF",
       "sector": "core-funds",
-      "price": 24.58,
+      "price": 25.88,
       "currency": "USD",
-      "changePercent": 16.4929
-    },
-    {
-      "symbol": "NET",
-      "name": "Cloudflare",
-      "sector": "platforms",
-      "price": 373.65,
-      "currency": "USD",
-      "changePercent": 13.2341
-    },
-    {
-      "symbol": "CIBR",
-      "name": "First Trust NASDAQ Cybersecurity ETF",
-      "sector": "platforms",
-      "price": 110.74,
-      "currency": "USD",
-      "changePercent": 8.335
+      "changePercent": 5.2888
     },
     {
       "symbol": "ANT",
       "name": "Anthropic",
       "sector": "ai-compute",
-      "price": 121.04,
+      "price": 126,
       "currency": "USD",
-      "changePercent": 8.2841
+      "changePercent": 4.0978
     },
     {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "sector": "ai-compute",
-      "price": 490.43,
-      "currency": "USD",
-      "changePercent": 7.1393
-    }
-  ],
-  "losers": [
-    {
-      "symbol": "MSTR",
-      "name": "Strategy",
+      "symbol": "NET",
+      "name": "Cloudflare",
       "sector": "platforms",
-      "price": 70.96,
+      "price": 384.01,
       "currency": "USD",
-      "changePercent": -15.4936
-    },
-    {
-      "symbol": "PURR",
-      "name": "Hyperliquid Strategies",
-      "sector": "platforms",
-      "price": 7.51,
-      "currency": "USD",
-      "changePercent": -6.3591
-    },
-    {
-      "symbol": "CUE",
-      "name": "Cue Biopharma",
-      "sector": "industrials",
-      "price": 8.71,
-      "currency": "USD",
-      "changePercent": -5.9395
-    },
-    {
-      "symbol": "APP",
-      "name": "AppLovin",
-      "sector": "platforms",
-      "price": 400.83,
-      "currency": "USD",
-      "changePercent": -5.0998
+      "changePercent": 2.7727
     },
     {
       "symbol": "MTDR",
       "name": "Matador Resources",
       "sector": "energy",
-      "price": 48.49,
+      "price": 49.52,
       "currency": "USD",
-      "changePercent": -3.9231
+      "changePercent": 2.1241
+    },
+    {
+      "symbol": "CIBR",
+      "name": "First Trust NASDAQ Cybersecurity ETF",
+      "sector": "platforms",
+      "price": 111.47,
+      "currency": "USD",
+      "changePercent": 0.6592
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "sector": "ai-compute",
+      "price": 47.94,
+      "currency": "USD",
+      "changePercent": -12.23
+    },
+    {
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "sector": "ai-compute",
+      "price": 14.48,
+      "currency": "USD",
+      "changePercent": -11.1656
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "sector": "ai-compute",
+      "price": 161.39,
+      "currency": "USD",
+      "changePercent": -10.1542
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "sector": "platforms",
+      "price": 64.4,
+      "currency": "USD",
+      "changePercent": -9.2446
+    },
+    {
+      "symbol": "ASTS",
+      "name": "AST SpaceMobile",
+      "sector": "industrials",
+      "price": 27.94,
+      "currency": "USD",
+      "changePercent": -8.0619
     }
   ],
   "sources": [
