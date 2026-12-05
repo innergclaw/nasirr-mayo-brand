@@ -12,7 +12,7 @@
  *     drawer below 960px, the standard Stay informed footer (Pulse + Newsletter), and
  *     a scroll-to-top arrow. No HTML changes needed beyond the script tag.
  *  2. Mount. If the page has elements with [data-innerg-nav="side"] or
- *     [data-innerg-nav="footer"] or [data-innerg-nav="signup"], the script fills
+ *     [data-innerg-nav="footer"], [data-innerg-nav="signup"], or [data-innerg-nav="band"], the script fills
  *     those and leaves the page shell in place (innergintel.study, research).
  *
  * Optional data-* on the script tag:
@@ -163,7 +163,14 @@
       var kind = m.getAttribute('data-innerg-nav');
       if (kind === 'footer') renderFooter(m);
       else if (kind === 'signup') renderSignup(m);
-      else renderSide(m, m.querySelector('[data-innerg-local="before"]'), m.querySelector('[data-innerg-local="after"]'));
+      else if (kind === 'band') {
+        var built = buildFooter();
+        m.id = 'ig-foot';
+        m.classList.add('ig-foot');
+        m.setAttribute('aria-label', 'INNERG INTEL');
+        m.innerHTML = built.innerHTML;
+        root.classList.add('ig-has-foot');
+      } else renderSide(m, m.querySelector('[data-innerg-local="before"]'), m.querySelector('[data-innerg-local="after"]'));
     });
     root.setAttribute('data-hub-nav', 'mount');
     return true;

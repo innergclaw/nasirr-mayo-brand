@@ -102,21 +102,21 @@ html.ig-has-foot footer:not(#ig-foot){display:none!important}
 .ig-signup .ig-card h2,#ig-foot .ig-card h2{margin:0;color:var(--ig-red);font:800 clamp(1.9rem,4vw,2.6rem)/1.08 var(--ig-serif);letter-spacing:-.02em;text-transform:none;text-align:left}
 .ig-signup .ig-desc,#ig-foot .ig-desc{margin:.7rem 0 0;max-width:42ch;color:var(--ig-ink);font-size:.95rem;line-height:1.45}
 
-#ig-foot [hidden],#ig-signup [hidden]{display:none!important}
-#ig-foot .ig-topics,#ig-signup .ig-topics{margin:1.2rem 0 0;padding:0;border:0;min-width:0}
-#ig-foot .ig-topics legend,#ig-signup .ig-topics legend{font:800 .69rem/1.3 var(--ig-sans);letter-spacing:.13em;text-transform:uppercase;margin:0 0 .45rem;color:var(--ig-ink);padding:0}
-#ig-foot .ig-chips,#ig-signup .ig-chips{display:flex;flex-wrap:wrap;gap:.48rem}
-#ig-foot .ig-chip,#ig-signup .ig-chip{display:inline-flex;gap:.36rem;align-items:center;min-height:38px;padding:.35rem .6rem;border:1px solid var(--ig-ink);color:var(--ig-ink);background:transparent;font:750 .78rem/1.2 var(--ig-sans);cursor:pointer}
-#ig-foot .ig-chip:hover,#ig-signup .ig-chip:hover{background:#eadbd1}
-#ig-foot .ig-chip[aria-pressed=true],#ig-signup .ig-chip[aria-pressed=true]{background:var(--ig-ink);color:var(--ig-paper)}
-#ig-foot .ig-chip:focus-visible,#ig-signup .ig-chip:focus-visible{outline:2px dashed var(--ig-red);outline-offset:3px}
-#ig-foot .ig-plus,#ig-signup .ig-plus{position:relative;width:.65rem;height:.65rem;flex:none}
-#ig-foot .ig-plus::before,#ig-foot .ig-plus::after,#ig-signup .ig-plus::before,#ig-signup .ig-plus::after{content:"";position:absolute;background:currentColor}
-#ig-foot .ig-plus::before,#ig-signup .ig-plus::before{left:0;right:0;top:50%;height:1.5px;transform:translateY(-50%)}
-#ig-foot .ig-plus::after,#ig-signup .ig-plus::after{top:0;bottom:0;left:50%;width:1.5px;transform:translateX(-50%)}
-#ig-foot .ig-hint,#ig-foot .ig-panel-copy,#ig-signup .ig-hint,#ig-signup .ig-panel-copy{margin:1rem 0 0;font-size:.92rem;line-height:1.45;color:var(--ig-ink)}
-#ig-foot .ig-panel,#ig-signup .ig-panel{margin-top:1rem}
-#ig-foot .ig-panel-link,#ig-signup .ig-panel-link{display:inline-flex;align-items:center;gap:.45rem;margin-top:.6rem;color:var(--ig-red);font:750 .84rem/1.3 var(--ig-sans);text-decoration:none}
-#ig-foot .ig-panel-link:hover,#ig-signup .ig-panel-link:hover{color:#7a1f1b}
+#ig-foot [hidden],#ig-signup [hidden],.ig-signup [hidden]{display:none!important}
+#ig-foot .ig-topics,.ig-signup .ig-topics{margin:1.2rem 0 0;padding:0;border:0;min-width:0}
+#ig-foot .ig-topics legend,.ig-signup .ig-topics legend{font:800 .69rem/1.3 var(--ig-sans);letter-spacing:.13em;text-transform:uppercase;margin:0 0 .45rem;color:var(--ig-ink);padding:0}
+#ig-foot .ig-chips,.ig-signup .ig-chips{display:flex;flex-wrap:wrap;gap:.48rem}
+#ig-foot .ig-chip,.ig-signup .ig-chip{display:inline-flex;gap:.36rem;align-items:center;min-height:38px;padding:.35rem .6rem;border:1px solid var(--ig-ink);color:var(--ig-ink);background:transparent;font:750 .78rem/1.2 var(--ig-sans);cursor:pointer}
+#ig-foot .ig-chip:hover,.ig-signup .ig-chip:hover{background:#eadbd1}
+#ig-foot .ig-chip[aria-pressed=true],.ig-signup .ig-chip[aria-pressed=true]{background:var(--ig-ink);color:var(--ig-paper)}
+#ig-foot .ig-chip:focus-visible,.ig-signup .ig-chip:focus-visible{outline:2px dashed var(--ig-red);outline-offset:3px}
+#ig-foot .ig-plus,.ig-signup .ig-plus{position:relative;width:.65rem;height:.65rem;flex:none}
+#ig-foot .ig-plus::before,#ig-foot .ig-plus::after,.ig-signup .ig-plus::before,.ig-signup .ig-plus::after{content:"";position:absolute;background:currentColor}
+#ig-foot .ig-plus::before,.ig-signup .ig-plus::before{left:0;right:0;top:50%;height:1.5px;transform:translateY(-50%)}
+#ig-foot .ig-plus::after,.ig-signup .ig-plus::after{top:0;bottom:0;left:50%;width:1.5px;transform:translateX(-50%)}
+#ig-foot .ig-hint,#ig-foot .ig-panel-copy,.ig-signup .ig-hint,.ig-signup .ig-panel-copy{margin:1rem 0 0;font-size:.92rem;line-height:1.45;color:var(--ig-ink)}
+#ig-foot .ig-panel,.ig-signup .ig-panel{margin-top:1rem}
+#ig-foot .ig-panel-link,.ig-signup .ig-panel-link{display:inline-flex;align-items:center;gap:.45rem;margin-top:.6rem;color:var(--ig-red);font:750 .84rem/1.3 var(--ig-sans);text-decoration:none}
+#ig-foot .ig-panel-link:hover,.ig-signup .ig-panel-link:hover{color:#7a1f1b}
 
 @media print{#ig-side,#ig-scrim,#ig-menu,#ig-top,#ig-foot{display:none!important}html.ig-has-nav body{padding-left:0!important}}
