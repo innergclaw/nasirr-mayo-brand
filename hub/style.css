@@ -295,3 +295,24 @@ body:not(.portrait) .socials ul{margin:0;justify-content:flex-end}
 @media (max-width:1000px){.fc-nodes{grid-template-columns:1fr 1fr}.fc-next{grid-column:1/-1}}
 @media (max-width:620px){.fc-head{grid-template-columns:1fr}.fc-mark{max-width:340px}.fc-nodes{grid-template-columns:1fr}.fc-kicker{letter-spacing:4px}}
 @media (prefers-reduced-motion:reduce){.fc-node:hover,.fc-node:focus-visible{transform:none}.fc-node:hover .fc-ring svg,.fc-node:focus-visible .fc-ring svg{animation:none}}
+
+/* Hub wheel: click cues, 2026-12-05 */
+.hub-hint{position:absolute;top:clamp(44px,6.5vh,62px);left:clamp(14px,1.6vw,26px);right:clamp(14px,1.6vw,26px);z-index:3;margin:0;pointer-events:none;
+  font-family:"Courier Prime",monospace;font-weight:700;font-size:13px;letter-spacing:.16em;line-height:1.35;text-transform:uppercase;color:var(--ink)}
+.hub-hint .hint-tap{display:none}
+@media (hover:none){.hub-hint .hint-click{display:none}.hub-hint .hint-tap{display:inline}}
+body:not(.portrait) .hub-hint{top:clamp(40px,6vh,54px);right:clamp(260px,38vw,520px)}
+.portrait .hub-hint{text-align:center;top:clamp(48px,7vh,70px);font-size:12px;letter-spacing:.12em}
+.portrait .hub-foot{padding-bottom:3.25rem}
+.wires .hub-arrow{fill:var(--red);stroke:var(--ink);stroke-width:1.8;stroke-linejoin:miter}
+@media (prefers-reduced-motion:no-preference){
+  .hub.loading .wires .hub-arrow{animation:arrowIn .45s var(--out) .95s both}
+  .hub.loading.cue .node{animation:bleed .5s var(--out) var(--in,0s) both,nodenudge 1.15s var(--out) calc(var(--in,0s) + .55s) 1,drift var(--dur,8s) ease-in-out var(--ph,0s) infinite}
+}
+@keyframes arrowIn{from{opacity:0}to{opacity:1}}
+@keyframes nodenudge{0%,100%{scale:1}35%{scale:1.07}60%{scale:1.02}}
+.node{cursor:pointer;border-width:7px;box-shadow:6px 5px 0 var(--ink)}
+.node:hover,.node:focus-visible{background:var(--red);color:var(--paper);box-shadow:7px 6px 0 var(--ink)}
+.node:active,.node.hot:active{scale:.97;background:#7a1f1b;color:var(--paper);box-shadow:2px 2px 0 var(--ink)}
+.nas-link{cursor:pointer}
+@media (prefers-reduced-motion:reduce){.node:active,.node.hot:active{scale:1}}
