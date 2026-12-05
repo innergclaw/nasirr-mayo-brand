@@ -61,7 +61,9 @@
   }
   function anim(el,kf,opt){return el.animate(kf,Object.assign({fill:'forwards'},opt)).finished}
   function pageOf(b){return document.getElementById('page-'+b)}
+  function setPageOpen(on){document.documentElement.classList.toggle('hub-page-open',!!on)}
   function showPage(pg){
+    setPageOpen(true);
     pg.hidden=false;[].forEach.call(pg.querySelectorAll('.rise'),function(e,i){e.style.setProperty('--i',i)});
     pg.classList.remove('enter');void pg.offsetWidth;pg.classList.add('enter');
   }
@@ -87,6 +89,7 @@
   }
   function focusHome(pg){var h=pg.querySelector('.home');h&&h.focus({preventScroll:true})}
   function goHome(instant){
+    setPageOpen(false);
     var pg=current&&pageOf(current),b=current;current=null;
     hub.getAnimations().forEach(function(a){a.cancel()});hub.style.opacity='';
     hub.classList.remove('loading');hub.classList.remove('gone');hot(null);

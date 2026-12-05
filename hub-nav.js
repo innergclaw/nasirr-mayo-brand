@@ -1,4 +1,4 @@
-/*! hub-nav.js v2.0.0 (2026-12-05) ~ INNERG INTEL shared navigation.
+/*! hub-nav.js v2.0.5 (2026-12-05) ~ INNERG INTEL shared navigation.
  * Canonical source: innergclaw/innerg-intel-study, assets/hub-nav.js + assets/hub-nav.css.
  * Every INNERG INTEL site keeps an identical copy of both files (sync with
  * scripts/sync-hub-nav.sh in innerg-intel-study). Edit links ONLY in LINKS below.
@@ -9,12 +9,11 @@
  *
  * Two modes:
  *  1. Shell (default). Injects a sticky sidebar at 960px and up, an Explore button +
- *     drawer below 960px, a footer with the INNERG Pulse / Newsletter sign-up, and
+ *     drawer below 960px, the standard Stay informed footer (Pulse + Newsletter), and
  *     a scroll-to-top arrow. No HTML changes needed beyond the script tag.
  *  2. Mount. If the page has elements with [data-innerg-nav="side"] or
- *     [data-innerg-nav="footer"], the script only renders the canonical links
- *     into them and leaves layout to the page (used by innergintel.study and
- *     research.innergintel.study, which ship their own shell).
+ *     [data-innerg-nav="footer"] or [data-innerg-nav="signup"], the script fills
+ *     those and leaves the page shell in place (innergintel.study, research).
  *
  * Optional data-* on the script tag:
  *   data-no-top     the page has its own scroll-to-top: skip the arrow
@@ -35,30 +34,23 @@
   var NEWSLETTER_EMBED = 'https://innergintelligence.substack.com/embed';
 
   // The one canonical link set. Order = order in the sidebar.
+  // An optional third item { side: false } keeps a link in the footer only.
   var LINKS = [
     { label: 'INNERG INTEL', items: [
       ['Home', 'https://innergintel.study/'],
       ['About INNERG INTEL', 'https://innergintel.study/#about']
     ]},
-    { label: 'Learn', items: [
-      ['INNERG LEARN', 'https://innergclaw.github.io/innerg-learn/'],
-      ['SI Workshops', 'https://innergclaw.github.io/innerg-ai-classes/'],
-      ['InnerG Intelligence Program', 'https://innergclaw.github.io/innerg-ai-program-signup/']
-    ]},
     { label: 'Research + news', items: [
       ['INNERG RESEARCH', 'https://research.innergintel.study/'],
       ['INNERG PULSE', 'https://pulse.innergintel.study/'],
-      ['Labor brief', 'https://pulse.innergintel.study/labor/'],
-      ['INNERG Market Pulse', 'https://innergclaw.github.io/innerg-watchlist/']
+      ['INNERG JOBS', 'https://pulse.innergintel.study/labor/']
     ]},
     { label: 'Read + watch', items: [
-      ['InnerGReads', 'https://www.innergreads.study/'],
-      ['INNERG Newsletter', 'https://innergintelligence.substack.com/'],
+      ['INNERG NEWSLETTER', 'https://innergintelligence.substack.com/'],
       ['YouTube', 'https://www.youtube.com/@innergintel']
     ]},
     { label: 'Community', items: [
-      ['INNERG ID membership', 'https://nasirr.innergintel.study/membership/'],
-      ['INNERG ECOSYSTEM', 'https://innergclaw.github.io/innerg-ecosystem/']
+      ['INNERG ID MEMBERSHIP', 'https://nasirr.innergintel.study/membership/']
     ]}
   ];
   window.INNERG_NAV_LINKS = LINKS;
@@ -142,9 +134,11 @@
     container.textContent = '';
     if (before) container.appendChild(before);
     LINKS.forEach(function (g, i) {
+      var items = g.items.filter(function (it) { return !(it[2] && it[2].side === false); });
+      if (!items.length) return;
       if (i > 0 || before) container.appendChild(el('p', 'side-label', g.label));
       var ul = el('ul');
-      g.items.forEach(function (it) { var li = el('li'); li.appendChild(linkFor(it)); ul.appendChild(li); });
+      items.forEach(function (it) { var li = el('li'); li.appendChild(linkFor(it)); ul.appendChild(li); });
       container.appendChild(ul);
     });
     if (after) container.appendChild(after);
@@ -162,15 +156,17 @@
     });
   }
 
-  // ---- Mount mode: the page owns its shell ----
-  var mounts = document.querySelectorAll('[data-innerg-nav]');
-  if (mounts.length) {
+  function fillMounts() {
+    var mounts = document.querySelectorAll('[data-innerg-nav]');
+    if (!mounts.length) return false;
     Array.prototype.forEach.call(mounts, function (m) {
-      if (m.getAttribute('data-innerg-nav') === 'footer') renderFooter(m);
+      var kind = m.getAttribute('data-innerg-nav');
+      if (kind === 'footer') renderFooter(m);
+      else if (kind === 'signup') renderSignup(m);
       else renderSide(m, m.querySelector('[data-innerg-local="before"]'), m.querySelector('[data-innerg-local="after"]'));
     });
     root.setAttribute('data-hub-nav', 'mount');
-    return;
+    return true;
   }
 
   // ---- Shell mode ----
@@ -184,6 +180,100 @@
     var meta = document.querySelector('meta[http-equiv="Content-Security-Policy" i]');
     if (!meta) return true;
     return /substack\.com/.test(meta.getAttribute('content') || '');
+  }
+
+
+  function plus() {
+    var s = el('span', 'ig-plus');
+    s.setAttribute('aria-hidden', 'true');
+    return s;
+  }
+
+  // Stay informed card, matching the innergintel.study footer.
+  function renderSignup(container) {
+    container.textContent = '';
+    container.classList.add('ig-signup');
+    if (!container.id) container.id = 'ig-signup';
+    container.setAttribute('aria-labelledby', 'ig-signup-title');
+    container.appendChild(el('p', 'ig-kicker', 'Stay close'));
+    var card = el('div', 'ig-card');
+    var h = el('h2', '', 'Stay informed.');
+    h.id = 'ig-signup-title';
+    card.appendChild(h);
+    card.appendChild(el('p', 'ig-desc', 'Market news from INNERG Pulse. Longer reads from the INNERG Newsletter. Pick one or both.'));
+    var set = el('fieldset', 'ig-topics');
+    var leg = el('legend', '', 'Choose your emails');
+    set.appendChild(leg);
+    var row = el('div', 'ig-chips');
+    var pulseBtn = el('button', 'ig-chip');
+    pulseBtn.type = 'button';
+    pulseBtn.setAttribute('aria-pressed', 'false');
+    pulseBtn.appendChild(plus());
+    pulseBtn.appendChild(document.createTextNode('INNERG Pulse'));
+    var newsBtn = el('button', 'ig-chip');
+    newsBtn.type = 'button';
+    newsBtn.setAttribute('aria-pressed', 'false');
+    newsBtn.appendChild(plus());
+    newsBtn.appendChild(document.createTextNode('INNERG Newsletter'));
+    row.appendChild(pulseBtn);
+    row.appendChild(newsBtn);
+    set.appendChild(row);
+    card.appendChild(set);
+    var hint = el('p', 'ig-hint', 'Choose an option above to open its signup form.');
+    card.appendChild(hint);
+    var pulsePanel = el('div', 'ig-panel');
+    pulsePanel.hidden = true;
+    var local = document.getElementById('signup-panel');
+    if (local) {
+      pulsePanel.appendChild(el('p', 'ig-panel-copy', 'The Pulse signup form is on this page.'));
+      var go = el('a', 'ig-panel-link', 'Go to the Pulse form');
+      go.href = '#signup-panel';
+      pulsePanel.appendChild(go);
+    } else {
+      pulsePanel.appendChild(el('p', 'ig-panel-copy', 'Sign up for market news on INNERG Pulse.'));
+      var go = el('a', 'ig-panel-link', 'Open the Pulse signup');
+      go.href = PULSE_FORM;
+      go.appendChild(svg(EXT));
+      pulsePanel.appendChild(go);
+    }
+    card.appendChild(pulsePanel);
+    var newsPanel = el('div', 'ig-panel');
+    newsPanel.hidden = true;
+    newsPanel.appendChild(el('p', 'ig-panel-copy', 'Subscribe to the INNERG Newsletter on Substack. This step is separate from Pulse.'));
+    if (embedAllowed()) {
+      var fr = el('iframe', 'ig-embed');
+      fr.src = NEWSLETTER_EMBED;
+      fr.title = 'Subscribe to the INNERG Newsletter on Substack';
+      fr.loading = 'lazy';
+      fr.referrerPolicy = 'strict-origin-when-cross-origin';
+      fr.width = '480';
+      fr.height = '300';
+      newsPanel.appendChild(fr);
+    }
+    var newsLink = el('a', 'ig-panel-link', 'Open Substack signup');
+    newsLink.href = NEWSLETTER;
+    newsLink.appendChild(svg(EXT));
+    newsPanel.appendChild(newsLink);
+    card.appendChild(newsPanel);
+    function show(which) {
+      var pulseOn = pulseBtn.getAttribute('aria-pressed') === 'true';
+      var newsOn = newsBtn.getAttribute('aria-pressed') === 'true';
+      if (which === 'pulse') pulseOn = !pulseOn;
+      if (which === 'news') newsOn = !newsOn;
+      pulseBtn.setAttribute('aria-pressed', pulseOn ? 'true' : 'false');
+      newsBtn.setAttribute('aria-pressed', newsOn ? 'true' : 'false');
+      pulsePanel.hidden = !pulseOn;
+      newsPanel.hidden = !newsOn;
+      hint.hidden = pulseOn || newsOn;
+      if (which === 'pulse' && pulseOn && local) {
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        try { local.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); } catch (e) {}
+      }
+    }
+    pulseBtn.addEventListener('click', function () { show('pulse'); });
+    newsBtn.addEventListener('click', function () { show('news'); });
+    container.appendChild(card);
+    return container;
   }
 
   function buildSidebar() {
@@ -207,7 +297,12 @@
     renderSide(nav);
     var stay = el('p', 'side-label', 'Stay close');
     var ul = el('ul'); var li = el('li'); var a = el('a', '', 'Sign up for emails');
-    a.href = '#ig-signup';
+    if (d.footer === 'off') {
+      a.href = PULSE_FORM;
+      a.appendChild(svg(EXT));
+    } else {
+      a.href = '#ig-signup';
+    }
     li.appendChild(a); ul.appendChild(li);
     nav.appendChild(stay); nav.appendChild(ul);
     inner.appendChild(nav);
@@ -228,34 +323,8 @@
     f.id = 'ig-foot';
     f.setAttribute('aria-label', 'INNERG INTEL');
     var grid = el('div', 'ig-foot-grid');
-    var sec = el('section', 'ig-signup');
-    sec.id = 'ig-signup';
-    sec.setAttribute('aria-labelledby', 'ig-signup-title');
-    sec.appendChild(el('p', 'ig-kicker', 'Stay close'));
-    var card = el('div', 'ig-card');
-    var h = el('h2', '', 'Stay informed.');
-    h.id = 'ig-signup-title';
-    card.appendChild(h);
-    card.appendChild(el('p', 'ig-desc', 'Market news from INNERG Pulse. Longer reads from the INNERG Newsletter. Pick one or both.'));
-    var row = el('div', 'ig-actions');
-    var pulse = el('a', 'ig-btn', 'Get INNERG Pulse');
-    pulse.href = (location.hostname === 'pulse.innergintel.study' && document.getElementById('signup-panel')) ? '#signup-panel' : PULSE_FORM;
-    var news = el('a', 'ig-btn ig-btn-outline', 'Subscribe to the Newsletter');
-    news.href = NEWSLETTER;
-    if (pulse.href.indexOf('#signup-panel') !== 0 && location.hostname !== 'pulse.innergintel.study') pulse.appendChild(svg(EXT));
-    news.appendChild(svg(EXT));
-    row.appendChild(pulse); row.appendChild(news);
-    card.appendChild(row);
-    if (embedAllowed()) {
-      var fr = el('iframe', 'ig-embed');
-      fr.src = NEWSLETTER_EMBED;
-      fr.title = 'Subscribe to the INNERG Newsletter on Substack';
-      fr.loading = 'lazy';
-      fr.referrerPolicy = 'strict-origin-when-cross-origin';
-      fr.width = '480'; fr.height = '300';
-      card.appendChild(fr);
-    }
-    sec.appendChild(card);
+    var sec = el('section');
+    renderSignup(sec);
     grid.appendChild(sec);
     var links = el('nav', 'ig-foot-links');
     links.setAttribute('aria-label', 'INNERG INTEL footer');
@@ -326,7 +395,7 @@
     body.insertBefore(side, body.firstChild);
     body.insertBefore(scrim, side.nextSibling);
     body.appendChild(menu);
-    if (d.footer !== 'off') body.appendChild(buildFooter());
+    if (d.footer !== 'off') { root.classList.add('ig-has-foot'); body.appendChild(buildFooter()); }
 
     if ('noTop' in d) return;
     var top = el('button', 'ig-top');
@@ -360,7 +429,10 @@
     var css = document.createElement('link');
     css.rel = 'stylesheet';
     css.href = script.src.replace(/hub-nav\.js(\?.*)?$/, 'hub-nav.css$1');
-    css.addEventListener('load', build, { once: true });
+    var ran = false;
+    function go() { if (ran) return; ran = true; if (!fillMounts()) build(); }
+    css.addEventListener('load', go);
+    css.addEventListener('error', go);
     document.head.appendChild(css);
   }
 
