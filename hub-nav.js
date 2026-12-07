@@ -48,7 +48,7 @@
     { label: 'Research + news', items: [
       ['INNERG RESEARCH', 'https://research.innergintel.study/'],
       ['INNERG PULSE', 'https://pulse.innergintel.study/'],
-      ['Labor brief', 'https://pulse.innergintel.study/labor/'],
+      ['Labor brief', 'https://pulse.innergintel.study/labor/', { side: false }],
       ['INNERG Market Pulse', 'https://innergclaw.github.io/innerg-watchlist/']
     ]},
     { label: 'Read + watch', items: [
@@ -142,9 +142,11 @@
     container.textContent = '';
     if (before) container.appendChild(before);
     LINKS.forEach(function (g, i) {
+      var items = g.items.filter(function (it) { return !(it[2] && it[2].side === false); });
+      if (!items.length) return;
       if (i > 0 || before) container.appendChild(el('p', 'side-label', g.label));
       var ul = el('ul');
-      g.items.forEach(function (it) { var li = el('li'); li.appendChild(linkFor(it)); ul.appendChild(li); });
+      items.forEach(function (it) { var li = el('li'); li.appendChild(linkFor(it)); ul.appendChild(li); });
       container.appendChild(ul);
     });
     if (after) container.appendChild(after);
