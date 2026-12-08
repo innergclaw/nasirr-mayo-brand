@@ -1,90 +1,90 @@
 {
-  "marketDate": "2026-12-04",
-  "generatedAt": "2026-12-04T21:36:09.966043Z",
+  "marketDate": "2026-12-07",
+  "generatedAt": "2026-12-08T02:33:17.407193Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
-      "symbol": "ZCSH",
-      "name": "The Zcash ETF",
-      "sector": "core-funds",
-      "price": 25.88,
-      "currency": "USD",
-      "changePercent": 5.2888
-    },
-    {
-      "symbol": "ANT",
-      "name": "Anthropic",
-      "sector": "ai-compute",
-      "price": 126,
-      "currency": "USD",
-      "changePercent": 4.0978
-    },
-    {
-      "symbol": "NET",
-      "name": "Cloudflare",
+      "symbol": "SCHW",
+      "name": "Charles Schwab",
       "sector": "platforms",
-      "price": 384.01,
+      "price": 91.2,
       "currency": "USD",
-      "changePercent": 2.7727
-    },
-    {
-      "symbol": "MTDR",
-      "name": "Matador Resources",
-      "sector": "energy",
-      "price": 49.52,
-      "currency": "USD",
-      "changePercent": 2.1241
-    },
-    {
-      "symbol": "CIBR",
-      "name": "First Trust NASDAQ Cybersecurity ETF",
-      "sector": "platforms",
-      "price": 111.47,
-      "currency": "USD",
-      "changePercent": 0.6592
-    }
-  ],
-  "losers": [
-    {
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "sector": "ai-compute",
-      "price": 47.94,
-      "currency": "USD",
-      "changePercent": -12.23
-    },
-    {
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "sector": "ai-compute",
-      "price": 14.48,
-      "currency": "USD",
-      "changePercent": -11.1656
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "sector": "ai-compute",
-      "price": 161.39,
-      "currency": "USD",
-      "changePercent": -10.1542
+      "changePercent": 1.4573
     },
     {
       "symbol": "MSTR",
       "name": "Strategy",
       "sector": "platforms",
-      "price": 64.4,
+      "price": 65.07,
       "currency": "USD",
-      "changePercent": -9.2446
+      "changePercent": 1.0404
     },
     {
-      "symbol": "ASTS",
-      "name": "AST SpaceMobile",
-      "sector": "industrials",
-      "price": 27.94,
+      "symbol": "APP",
+      "name": "AppLovin",
+      "sector": "platforms",
+      "price": 389.04,
       "currency": "USD",
-      "changePercent": -8.0619
+      "changePercent": 0.4
+    },
+    {
+      "symbol": "CECO",
+      "name": "CECO Environmental",
+      "sector": "industrials",
+      "price": 54.75,
+      "currency": "USD",
+      "changePercent": 0.183
+    },
+    {
+      "symbol": "HOOD",
+      "name": "Robinhood Markets",
+      "sector": "platforms",
+      "price": 69.09,
+      "currency": "USD",
+      "changePercent": 0.0434
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "ZCSH",
+      "name": "The Zcash ETF",
+      "sector": "core-funds",
+      "price": 19.71,
+      "currency": "USD",
+      "changePercent": -23.8408
+    },
+    {
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "sector": "ai-compute",
+      "price": 13.27,
+      "currency": "USD",
+      "changePercent": -8.3564
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "sector": "ai-compute",
+      "price": 115.68,
+      "currency": "USD",
+      "changePercent": -8.1905
+    },
+    {
+      "symbol": "DRAM",
+      "name": "Roundhill Memory ETF",
+      "sector": "ai-compute",
+      "price": 39.56,
+      "currency": "USD",
+      "changePercent": -6.3225
+    },
+    {
+      "symbol": "STX",
+      "name": "Seagate Technology",
+      "sector": "ai-compute",
+      "price": 509.63,
+      "currency": "USD",
+      "changePercent": -6.1662
     }
   ],
   "sources": [
