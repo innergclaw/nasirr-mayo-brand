@@ -1,90 +1,90 @@
 {
-  "marketDate": "2026-12-07",
-  "generatedAt": "2026-12-08T02:33:17.407193Z",
+  "marketDate": "2026-12-08",
+  "generatedAt": "2026-12-09T00:16:37.792184Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
-      "symbol": "SCHW",
-      "name": "Charles Schwab",
-      "sector": "platforms",
-      "price": 91.2,
-      "currency": "USD",
-      "changePercent": 1.4573
-    },
-    {
-      "symbol": "MSTR",
-      "name": "Strategy",
-      "sector": "platforms",
-      "price": 65.07,
-      "currency": "USD",
-      "changePercent": 1.0404
-    },
-    {
       "symbol": "APP",
       "name": "AppLovin",
       "sector": "platforms",
-      "price": 389.04,
+      "price": 433.38,
       "currency": "USD",
-      "changePercent": 0.4
+      "changePercent": 11.3973
     },
     {
-      "symbol": "CECO",
-      "name": "CECO Environmental",
+      "symbol": "SPCX",
+      "name": "SpaceX (Space Exploration Technologies)",
       "sector": "industrials",
-      "price": 54.75,
+      "price": 135.125,
       "currency": "USD",
-      "changePercent": 0.183
+      "changePercent": 5.4017
     },
     {
-      "symbol": "HOOD",
-      "name": "Robinhood Markets",
-      "sector": "platforms",
-      "price": 69.09,
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "sector": "industrials",
+      "price": 57.14,
       "currency": "USD",
-      "changePercent": 0.0434
+      "changePercent": 4.8633
+    },
+    {
+      "symbol": "CIBR",
+      "name": "First Trust NASDAQ Cybersecurity ETF",
+      "sector": "platforms",
+      "price": 112.54,
+      "currency": "USD",
+      "changePercent": 4.5522
+    },
+    {
+      "symbol": "NET",
+      "name": "Cloudflare",
+      "sector": "platforms",
+      "price": 376,
+      "currency": "USD",
+      "changePercent": 3.7814
     }
   ],
   "losers": [
     {
-      "symbol": "ZCSH",
-      "name": "The Zcash ETF",
-      "sector": "core-funds",
-      "price": 19.71,
+      "symbol": "CUE",
+      "name": "Cue Biopharma",
+      "sector": "industrials",
+      "price": 7.08,
       "currency": "USD",
-      "changePercent": -23.8408
+      "changePercent": -8.6452
     },
     {
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "sector": "ai-compute",
-      "price": 13.27,
+      "symbol": "ALGT",
+      "name": "Allegiant Travel",
+      "sector": "industrials",
+      "price": 83.23,
       "currency": "USD",
-      "changePercent": -8.3564
+      "changePercent": -5.1402
     },
     {
-      "symbol": "ANT",
-      "name": "Anthropic",
-      "sector": "ai-compute",
-      "price": 115.68,
+      "symbol": "MOS",
+      "name": "The Mosaic Company",
+      "sector": "materials",
+      "price": 20.16,
       "currency": "USD",
-      "changePercent": -8.1905
+      "changePercent": -3.1235
     },
     {
-      "symbol": "DRAM",
-      "name": "Roundhill Memory ETF",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
       "sector": "ai-compute",
-      "price": 39.56,
+      "price": 418.96,
       "currency": "USD",
-      "changePercent": -6.3225
+      "changePercent": -2.2697
     },
     {
-      "symbol": "STX",
-      "name": "Seagate Technology",
-      "sector": "ai-compute",
-      "price": 509.63,
+      "symbol": "NTR",
+      "name": "Nutrien",
+      "sector": "materials",
+      "price": 66.3,
       "currency": "USD",
-      "changePercent": -6.1662
+      "changePercent": -2.0679
     }
   ],
   "sources": [
