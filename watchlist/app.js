@@ -91,7 +91,7 @@ async function loadData() {
     if(!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if(!Array.isArray(data.assets) || !data.assets.length || !Array.isArray(data.sectors) || !Number.isFinite(Date.parse(data.generatedAt))) throw new Error('Invalid snapshot');
-    if (VIEW === 'stocks') { data.assets = data.assets.filter(a=>a.assetType!=='Crypto'); data.sectors = data.sectors.filter(s=>data.assets.some(a=>a.sector===s.id)); delete data.leadersByView; }
+    if (VIEW === 'stocks') { data.assets = data.assets.filter(a=>a.assetType==='Stock'); data.sectors = data.sectors.filter(s=>data.assets.some(a=>a.sector===s.id)); delete data.leadersByView; }
     renderSnapshot(data);
   } catch {
     document.querySelector('#market-state').textContent = snapshot ? 'could not refresh, showing previous prices' : 'prices unavailable';
