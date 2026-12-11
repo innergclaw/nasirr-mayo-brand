@@ -7,7 +7,7 @@ test('watchlist return destination stays same-origin',()=>{
   assert.notEqual(getSafeDestination('?next=https://evil.example/watchlist/'),'https://evil.example/watchlist/');
 });
 test('public mirror never includes private research',async()=>{
-  assert.deepEqual((await readdir('watchlist')).sort(),['app.js','assets','brief.mjs','closing-report.mjs','crypto','data','display.mjs','index.html','interactive-charts.mjs','market-update.mjs','member-access.mjs','watchlist-chart.mjs','news.mjs','section-nav.mjs','stocks','styles.css','weekly-mover.mjs'].sort());
+  assert.deepEqual((await readdir('watchlist')).sort(),['app.js','assets','brief.mjs','closing-report.mjs','crypto','data','display.mjs','hub-nav.css','hub-nav.js','index.html','interactive-charts.mjs','market-update.mjs','member-access.mjs','watchlist-chart.mjs','news.mjs','section-nav.mjs','stocks','styles.css','weekly-mover.mjs'].sort());
   const names=[];
   async function walk(dir,prefix=''){
     for(const entry of await readdir(dir,{withFileTypes:true})){
@@ -22,7 +22,8 @@ test('public mirror never includes private research',async()=>{
   assert.match(app,/const DATA_URL = document\.body\?\.dataset\.dataUrl \|\| 'https:\/\/innergclaw\.github\.io\/innerg-watchlist\/data\/watchlist\.json';/);
   const page=await readFile('watchlist/index.html','utf8');
   assert.match(page,/data-data-url="https:\/\/innergclaw\.github\.io\/innerg-watchlist\/data\/watchlist\.json"/);
-  assert.match(page,/data-update-url="https:\/\/innergclaw\.github\.io\/innerg-watchlist\/data\/market-updates\.json"/);
+  assert.match(page,/<h1>Watchlist<\/h1>/);
+  assert.doesNotMatch(page,/member-access\.mjs|market-update\.mjs|closing-report\.mjs|data-update-url=/);
   assert.match(page,/rel="canonical" href="https:\/\/nasirr\.innergintel\.study\/watchlist\/"/);
   const stocks=await readFile('watchlist/stocks/index.html','utf8');
   assert.match(stocks,/data-data-url="https:\/\/innergclaw\.github\.io\/innerg-watchlist\/data\/watchlist\.json"/);

@@ -1,48 +1,48 @@
 {
-  "marketDate": "2026-11-12",
-  "generatedAt": "2026-11-12T21:25:54.552646Z",
+  "marketDate": "2026-12-10",
+  "generatedAt": "2026-12-11T06:46:48.062718Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
-      "symbol": "CECO",
-      "name": "CECO Environmental",
+      "symbol": "SPCX",
+      "name": "SpaceX (Space Exploration Technologies)",
       "sector": "industrials",
-      "price": 56,
+      "price": 139.22,
       "currency": "USD",
-      "changePercent": 4.6729
+      "changePercent": 0.8987
+    },
+    {
+      "symbol": "ZCSH",
+      "name": "The Zcash ETF",
+      "sector": "core-funds",
+      "price": 20.07,
+      "currency": "USD",
+      "changePercent": 0.753
+    },
+    {
+      "symbol": "APP",
+      "name": "AppLovin",
+      "sector": "platforms",
+      "price": 438.37,
+      "currency": "USD",
+      "changePercent": 0.3135
+    },
+    {
+      "symbol": "AMLP",
+      "name": "Alerian MLP ETF",
+      "sector": "energy",
+      "price": 50.17,
+      "currency": "USD",
+      "changePercent": 0.2398
     },
     {
       "symbol": "USO",
       "name": "United States Oil Fund",
       "sector": "energy",
-      "price": 146.07,
+      "price": 136.33,
       "currency": "USD",
-      "changePercent": 3.2516
-    },
-    {
-      "symbol": "HAFN",
-      "name": "Hafnia Limited",
-      "sector": "energy",
-      "price": 9.62,
-      "currency": "USD",
-      "changePercent": 2.1231
-    },
-    {
-      "symbol": "LYB",
-      "name": "LyondellBasell Industries",
-      "sector": "materials",
-      "price": 63.88,
-      "currency": "USD",
-      "changePercent": 2.0773
-    },
-    {
-      "symbol": "OXY",
-      "name": "Occidental Petroleum",
-      "sector": "energy",
-      "price": 58.4,
-      "currency": "USD",
-      "changePercent": 2.0266
+      "changePercent": -0.6486
     }
   ],
   "losers": [
@@ -50,46 +50,45 @@
       "symbol": "OPEN",
       "name": "Opendoor Technologies",
       "sector": "platforms",
-      "price": 1.235,
+      "price": 1.035,
       "currency": "USD",
-      "changePercent": -9.5238
+      "changePercent": -11.5385
     },
     {
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "sector": "ai-compute",
-      "price": 56.6,
-      "currency": "USD",
-      "changePercent": -6.8619
-    },
-    {
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "sector": "ai-compute",
-      "price": 19.48,
-      "currency": "USD",
-      "changePercent": -6.5259
-    },
-    {
-      "symbol": "MOS",
-      "name": "The Mosaic Company",
+      "symbol": "OLN",
+      "name": "Olin Corporation",
       "sector": "materials",
-      "price": 21.76,
+      "price": 14.68,
       "currency": "USD",
-      "changePercent": -4.5614
+      "changePercent": -10.269
     },
     {
-      "symbol": "ASST",
-      "name": "Strive",
-      "sector": "platforms",
-      "price": 22.25,
+      "symbol": "CUE",
+      "name": "Cue Biopharma",
+      "sector": "industrials",
+      "price": 7.93,
       "currency": "USD",
-      "changePercent": -4.0948
+      "changePercent": -9.1638
+    },
+    {
+      "symbol": "PURR",
+      "name": "Hyperliquid Strategies",
+      "sector": "platforms",
+      "price": 7.21,
+      "currency": "USD",
+      "changePercent": -8.3863
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "sector": "platforms",
+      "price": 64.33,
+      "currency": "USD",
+      "changePercent": -8.2311
     }
   ],
   "sources": [
-    "Yahoo Finance chart data",
-    "Hyperliquid public API"
+    "Yahoo Finance chart data"
   ],
   "disclaimer": "Research and education only. Prices can be delayed."
 }

@@ -8,7 +8,7 @@ const snapshotUrl = `${origin}data/watchlist.json`;
 const updatesUrl = `${origin}data/market-updates.json`;
 const destination = new URL('../watchlist/', import.meta.url);
 const files = [
-  'index.html',
+  // The custom-domain homepage is a local watchlist-only view, not a Pulse mirror.
   'styles.css',
   'app.js',
   'display.mjs',
@@ -21,15 +21,11 @@ const files = [
   'closing-report.mjs',
   'market-update.mjs',
   'watchlist-chart.mjs',
-  'stocks/index.html',
-  'crypto/index.html',
+  'hub-nav.js',
+  'hub-nav.css',
+  // Custom-domain route HTML is maintained locally (including the legacy redirect).
 ];
 const pages = {
-  'index.html': {
-    og: origin,
-    canonical: home,
-    required: ['data-data-url="data/watchlist.json"', 'data-update-url="data/market-updates.json"'],
-  },
   'stocks/index.html': {
     og: `${origin}stocks/`,
     canonical: `${home}stocks/`,
@@ -72,6 +68,8 @@ const results = await Promise.all(files.map(async file => {
   if (file === 'app.js') {
     const contract = "const DATA_URL = document.body?.dataset.dataUrl || 'data/watchlist.json';";
     requireText(content, contract, 'Data source contract');
+    requireText(content, '    renderSnapshot(data);', 'Stock view data contract');
+    content = content.replace('    renderSnapshot(data);', "    if (VIEW === 'stocks') { data.assets = data.assets.filter(a=>a.assetType==='Stock'); data.sectors = data.sectors.filter(s=>data.assets.some(a=>a.sector===s.id)); delete data.leadersByView; }\n    renderSnapshot(data);");
     content = content.replace(contract, `const DATA_URL = document.body?.dataset.dataUrl || '${snapshotUrl}';`);
   }
   if (file === 'market-update.mjs') {
