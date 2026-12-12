@@ -1,90 +1,90 @@
 {
-  "marketDate": "2026-12-10",
-  "generatedAt": "2026-12-11T06:46:48.062718Z",
+  "marketDate": "2026-12-11",
+  "generatedAt": "2026-12-12T06:43:38.268396Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
+      "symbol": "ALGT",
+      "name": "Allegiant Travel",
+      "sector": "industrials",
+      "price": 95.34,
+      "currency": "USD",
+      "changePercent": 10.5776
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "sector": "ai-compute",
+      "price": 121.64,
+      "currency": "USD",
+      "changePercent": 4.6816
+    },
+    {
+      "symbol": "STM",
+      "name": "STMicroelectronics",
+      "sector": "ai-compute",
+      "price": 41.29,
+      "currency": "USD",
+      "changePercent": 4.215
+    },
+    {
       "symbol": "SPCX",
       "name": "SpaceX (Space Exploration Technologies)",
       "sector": "industrials",
-      "price": 139.22,
+      "price": 144.76,
       "currency": "USD",
-      "changePercent": 0.8987
+      "changePercent": 3.9793
+    },
+    {
+      "symbol": "SGI",
+      "name": "Somnigroup International",
+      "sector": "industrials",
+      "price": 63.72,
+      "currency": "USD",
+      "changePercent": 3.7278
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "sector": "ai-compute",
+      "price": 12.06,
+      "currency": "USD",
+      "changePercent": -12.2271
+    },
+    {
+      "symbol": "MTDR",
+      "name": "Matador Resources",
+      "sector": "energy",
+      "price": 42.61,
+      "currency": "USD",
+      "changePercent": -9.6863
     },
     {
       "symbol": "ZCSH",
       "name": "The Zcash ETF",
       "sector": "core-funds",
-      "price": 20.07,
+      "price": 18.55,
       "currency": "USD",
-      "changePercent": 0.753
+      "changePercent": -7.5735
     },
     {
-      "symbol": "APP",
-      "name": "AppLovin",
-      "sector": "platforms",
-      "price": 438.37,
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "sector": "ai-compute",
+      "price": 40.75,
       "currency": "USD",
-      "changePercent": 0.3135
-    },
-    {
-      "symbol": "AMLP",
-      "name": "Alerian MLP ETF",
-      "sector": "energy",
-      "price": 50.17,
-      "currency": "USD",
-      "changePercent": 0.2398
-    },
-    {
-      "symbol": "USO",
-      "name": "United States Oil Fund",
-      "sector": "energy",
-      "price": 136.33,
-      "currency": "USD",
-      "changePercent": -0.6486
-    }
-  ],
-  "losers": [
-    {
-      "symbol": "OPEN",
-      "name": "Opendoor Technologies",
-      "sector": "platforms",
-      "price": 1.035,
-      "currency": "USD",
-      "changePercent": -11.5385
-    },
-    {
-      "symbol": "OLN",
-      "name": "Olin Corporation",
-      "sector": "materials",
-      "price": 14.68,
-      "currency": "USD",
-      "changePercent": -10.269
-    },
-    {
-      "symbol": "CUE",
-      "name": "Cue Biopharma",
-      "sector": "industrials",
-      "price": 7.93,
-      "currency": "USD",
-      "changePercent": -9.1638
-    },
-    {
-      "symbol": "PURR",
-      "name": "Hyperliquid Strategies",
-      "sector": "platforms",
-      "price": 7.21,
-      "currency": "USD",
-      "changePercent": -8.3863
+      "changePercent": -7.2388
     },
     {
       "symbol": "MSTR",
       "name": "Strategy",
       "sector": "platforms",
-      "price": 64.33,
+      "price": 60.16,
       "currency": "USD",
-      "changePercent": -8.2311
+      "changePercent": -6.4822
     }
   ],
   "sources": [
