@@ -1,6 +1,6 @@
 {
   "marketDate": "2026-12-16",
-  "generatedAt": "2026-12-16T21:54:16.157944Z",
+  "generatedAt": "2026-12-17T02:38:40.570714Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
@@ -82,9 +82,9 @@
       "symbol": "ALGT",
       "name": "Allegiant Travel",
       "sector": "industrials",
-      "price": 86.485,
+      "price": 86.49,
       "currency": "USD",
-      "changePercent": -3.2606
+      "changePercent": -3.255
     }
   ],
   "sources": [
