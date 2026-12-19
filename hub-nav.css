@@ -95,3 +95,6 @@ html.ig-lock{overflow:hidden}
 @media (min-width:960px){#ig-foot .ig-foot-base{padding-bottom:1.6rem}}
 @media (prefers-reduced-motion:reduce){#ig-side,#ig-side.is-open,#ig-top{transition:none}}
 @media print{#ig-side,#ig-scrim,#ig-menu,#ig-top,#ig-foot{display:none!important}html.ig-has-nav body{padding-left:0!important}}
+
+/* Match the shared INNERG drawer emblem. */
+#ig-side .ig-emblem{display:block;width:44px;height:44px;flex:none;border-radius:50%}

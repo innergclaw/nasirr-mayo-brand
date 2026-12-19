@@ -61,7 +61,23 @@
       ['INNERG ECOSYSTEM', 'https://innergclaw.github.io/innerg-ecosystem/']
     ]}
   ];
-  window.INNERG_NAV_LINKS = LINKS;
+  // Match the current INNERG INTEL / PULSE menu without changing footer links.
+  var SIDEBAR_LINKS = [
+    { label: 'INNERG INTEL', items: [
+      ['Home', 'https://innergintel.study/'],
+      ['About INNERG INTEL', 'https://innergintel.study/#about']
+    ]},
+    { label: 'Research + news', items: [
+      ['INNERG RESEARCH', 'https://research.innergintel.study/'],
+      ['INNERG PULSE', 'https://pulse.innergintel.study/'],
+      ['INNERG JOBS', 'https://pulse.innergintel.study/labor/', { side: false }]
+    ]},
+    { label: 'Read + watch', items: [
+      ['INNERG NEWSLETTER', 'https://innergintelligence.substack.com/'],
+      ['YOUTUBE', 'https://www.youtube.com/@innergintel']
+    ]}
+  ];
+  window.INNERG_NAV_LINKS = SIDEBAR_LINKS;
 
   var script = document.currentScript;
   var d = (script && script.dataset) || {};
@@ -141,7 +157,7 @@
   function renderSide(container, before, after) {
     container.textContent = '';
     if (before) container.appendChild(before);
-    LINKS.forEach(function (g, i) {
+    SIDEBAR_LINKS.forEach(function (g, i) {
       var items = g.items.filter(function (it) { return !(it[2] && it[2].side === false); });
       if (!items.length) return;
       if (i > 0 || before) container.appendChild(el('p', 'side-label', g.label));
@@ -196,7 +212,12 @@
     var head = el('div', 'ig-side-head');
     var brand = el('a', 'ig-brand');
     brand.href = HOME;
-    brand.appendChild(el('span', 'ig-mark'));
+    var emblem = el('img', 'ig-emblem');
+    emblem.src = new URL('assets/innerg-emblem.webp', script.src).href;
+    emblem.width = 44;
+    emblem.height = 44;
+    emblem.alt = '';
+    brand.appendChild(emblem);
     brand.appendChild(el('span', '', 'INNERG INTEL'));
     head.appendChild(brand);
     var close = el('button', 'ig-close');
@@ -207,11 +228,6 @@
     var nav = el('nav', 'side-nav');
     nav.setAttribute('aria-label', 'INNERG INTEL sites');
     renderSide(nav);
-    var stay = el('p', 'side-label', 'Stay close');
-    var ul = el('ul'); var li = el('li'); var a = el('a', '', 'Sign up for emails');
-    a.href = '#ig-signup';
-    li.appendChild(a); ul.appendChild(li);
-    nav.appendChild(stay); nav.appendChild(ul);
     inner.appendChild(nav);
     var foot = el('div', 'ig-side-foot');
     var motto = el('p');
