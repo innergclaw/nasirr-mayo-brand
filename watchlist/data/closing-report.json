@@ -1,6 +1,6 @@
 {
   "marketDate": "2026-12-22",
-  "generatedAt": "2026-12-23T00:34:31.769564Z",
+  "generatedAt": "2026-12-23T02:41:16.225671Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
@@ -60,7 +60,7 @@
       "sector": "industrials",
       "price": 30.12,
       "currency": "USD",
-      "changePercent": -8.2546
+      "changePercent": -8.2547
     },
     {
       "symbol": "RKLB",
