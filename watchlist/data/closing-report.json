@@ -1,90 +1,90 @@
 {
-  "marketDate": "2026-12-22",
-  "generatedAt": "2026-12-23T02:41:16.225671Z",
+  "marketDate": "2026-12-21",
+  "generatedAt": "2026-12-23T19:53:57.141837Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
-      "symbol": "ZCSH",
-      "name": "The Zcash ETF",
-      "sector": "core-funds",
-      "price": 19.34,
+      "symbol": "ASTS",
+      "name": "AST SpaceMobile",
+      "sector": "industrials",
+      "price": 32.83,
       "currency": "USD",
-      "changePercent": 17.7832
+      "changePercent": 16.7496
     },
     {
-      "symbol": "MSTR",
-      "name": "Strategy",
+      "symbol": "OLN",
+      "name": "Olin Corporation",
+      "sector": "materials",
+      "price": 14.95,
+      "currency": "USD",
+      "changePercent": 6.7095
+    },
+    {
+      "symbol": "NET",
+      "name": "Cloudflare",
       "sector": "platforms",
-      "price": 61.51,
+      "price": 398,
       "currency": "USD",
-      "changePercent": 6.0883
+      "changePercent": 6.1815
     },
     {
-      "symbol": "USO",
-      "name": "United States Oil Fund",
-      "sector": "energy",
-      "price": 142.59,
+      "symbol": "MOS",
+      "name": "The Mosaic Company",
+      "sector": "materials",
+      "price": 21.98,
       "currency": "USD",
-      "changePercent": 3.371
+      "changePercent": 2.6623
     },
     {
-      "symbol": "PURR",
-      "name": "Hyperliquid Strategies",
+      "symbol": "HOOD",
+      "name": "Robinhood Markets",
       "sector": "platforms",
-      "price": 8.28,
+      "price": 75.05,
       "currency": "USD",
-      "changePercent": 3.3708
-    },
-    {
-      "symbol": "OXY",
-      "name": "Occidental Petroleum",
-      "sector": "energy",
-      "price": 52.37,
-      "currency": "USD",
-      "changePercent": 2.7266
+      "changePercent": 2.6114
     }
   ],
   "losers": [
     {
+      "symbol": "CUE",
+      "name": "Cue Biopharma",
+      "sector": "industrials",
+      "price": 6.24,
+      "currency": "USD",
+      "changePercent": -12.9707
+    },
+    {
+      "symbol": "ZCSH",
+      "name": "The Zcash ETF",
+      "sector": "core-funds",
+      "price": 16.42,
+      "currency": "USD",
+      "changePercent": -6.7575
+    },
+    {
       "symbol": "IREN",
       "name": "IREN Limited",
       "sector": "ai-compute",
-      "price": 12.34,
+      "price": 13.5,
       "currency": "USD",
-      "changePercent": -8.5926
-    },
-    {
-      "symbol": "ASTS",
-      "name": "AST SpaceMobile",
-      "sector": "industrials",
-      "price": 30.12,
-      "currency": "USD",
-      "changePercent": -8.2547
-    },
-    {
-      "symbol": "RKLB",
-      "name": "Rocket Lab",
-      "sector": "industrials",
-      "price": 56.24,
-      "currency": "USD",
-      "changePercent": -7.9843
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "sector": "ai-compute",
-      "price": 161.53,
-      "currency": "USD",
-      "changePercent": -7.6444
+      "changePercent": -4.7955
     },
     {
       "symbol": "ANT",
       "name": "Anthropic",
       "sector": "ai-compute",
-      "price": 137.85,
+      "price": 148.5,
       "currency": "USD",
-      "changePercent": -7.1717
+      "changePercent": -4.2368
+    },
+    {
+      "symbol": "CECO",
+      "name": "CECO Environmental",
+      "sector": "industrials",
+      "price": 67,
+      "currency": "USD",
+      "changePercent": -3.6526
     }
   ],
   "sources": [
