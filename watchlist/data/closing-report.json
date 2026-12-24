@@ -1,90 +1,90 @@
 {
-  "marketDate": "2026-12-21",
-  "generatedAt": "2026-12-23T19:53:57.141837Z",
+  "marketDate": "2026-12-23",
+  "generatedAt": "2026-12-24T00:11:37.580775Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
-      "symbol": "ASTS",
-      "name": "AST SpaceMobile",
-      "sector": "industrials",
-      "price": 32.83,
-      "currency": "USD",
-      "changePercent": 16.7496
-    },
-    {
-      "symbol": "OLN",
-      "name": "Olin Corporation",
-      "sector": "materials",
-      "price": 14.95,
-      "currency": "USD",
-      "changePercent": 6.7095
-    },
-    {
-      "symbol": "NET",
-      "name": "Cloudflare",
-      "sector": "platforms",
-      "price": 398,
-      "currency": "USD",
-      "changePercent": 6.1815
-    },
-    {
-      "symbol": "MOS",
-      "name": "The Mosaic Company",
-      "sector": "materials",
-      "price": 21.98,
-      "currency": "USD",
-      "changePercent": 2.6623
-    },
-    {
-      "symbol": "HOOD",
-      "name": "Robinhood Markets",
-      "sector": "platforms",
-      "price": 75.05,
-      "currency": "USD",
-      "changePercent": 2.6114
-    }
-  ],
-  "losers": [
-    {
-      "symbol": "CUE",
-      "name": "Cue Biopharma",
-      "sector": "industrials",
-      "price": 6.24,
-      "currency": "USD",
-      "changePercent": -12.9707
-    },
-    {
       "symbol": "ZCSH",
       "name": "The Zcash ETF",
       "sector": "core-funds",
-      "price": 16.42,
+      "price": 19.36,
       "currency": "USD",
-      "changePercent": -6.7575
+      "changePercent": 17.905
     },
     {
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "sector": "ai-compute",
-      "price": 13.5,
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "sector": "platforms",
+      "price": 61.41,
       "currency": "USD",
-      "changePercent": -4.7955
+      "changePercent": 5.9158
+    },
+    {
+      "symbol": "PURR",
+      "name": "Hyperliquid Strategies",
+      "sector": "platforms",
+      "price": 8.37,
+      "currency": "USD",
+      "changePercent": 4.4944
     },
     {
       "symbol": "ANT",
       "name": "Anthropic",
       "sector": "ai-compute",
-      "price": 148.5,
+      "price": 152.91,
       "currency": "USD",
-      "changePercent": -4.2368
+      "changePercent": 2.9697
     },
     {
-      "symbol": "CECO",
-      "name": "CECO Environmental",
-      "sector": "industrials",
-      "price": 67,
+      "symbol": "MOS",
+      "name": "The Mosaic Company",
+      "sector": "materials",
+      "price": 22.52,
       "currency": "USD",
-      "changePercent": -3.6526
+      "changePercent": 2.4568
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "ASTS",
+      "name": "AST SpaceMobile",
+      "sector": "industrials",
+      "price": 28.56,
+      "currency": "USD",
+      "changePercent": -13.0064
+    },
+    {
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "sector": "ai-compute",
+      "price": 12.65,
+      "currency": "USD",
+      "changePercent": -6.2963
+    },
+    {
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "sector": "industrials",
+      "price": 57.395,
+      "currency": "USD",
+      "changePercent": -6.0946
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "sector": "ai-compute",
+      "price": 164.58,
+      "currency": "USD",
+      "changePercent": -5.9005
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "sector": "ai-compute",
+      "price": 187.6,
+      "currency": "USD",
+      "changePercent": -4.8681
     }
   ],
   "sources": [
