@@ -1,48 +1,48 @@
 {
-  "marketDate": "2026-12-23",
-  "generatedAt": "2026-12-24T02:51:06.328677Z",
+  "marketDate": "2026-12-24",
+  "generatedAt": "2026-12-25T00:05:11.877477Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "sector": "ai-compute",
+      "price": 13.74,
+      "currency": "USD",
+      "changePercent": 8.6166
+    },
+    {
+      "symbol": "ZCSH",
+      "name": "The Zcash ETF",
+      "sector": "core-funds",
+      "price": 20.85,
+      "currency": "USD",
+      "changePercent": 7.6963
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "sector": "platforms",
+      "price": 65.9,
+      "currency": "USD",
+      "changePercent": 7.3115
+    },
+    {
       "symbol": "ANT",
       "name": "Anthropic",
       "sector": "ai-compute",
-      "price": 152.91,
+      "price": 157.05,
       "currency": "USD",
-      "changePercent": 10.9249
+      "changePercent": 2.7075
     },
     {
       "symbol": "CRWV",
       "name": "CoreWeave",
       "sector": "ai-compute",
-      "price": 55.74,
+      "price": 57.05,
       "currency": "USD",
-      "changePercent": 6.6386
-    },
-    {
-      "symbol": "OPEN",
-      "name": "Opendoor Technologies",
-      "sector": "platforms",
-      "price": 1.17,
-      "currency": "USD",
-      "changePercent": 4.4643
-    },
-    {
-      "symbol": "MN",
-      "name": "Corgi MANGOS ETF",
-      "sector": "core-funds",
-      "price": 23.46,
-      "currency": "USD",
-      "changePercent": 4.2667
-    },
-    {
-      "symbol": "MOS",
-      "name": "The Mosaic Company",
-      "sector": "materials",
-      "price": 22.52,
-      "currency": "USD",
-      "changePercent": 3.4926
+      "changePercent": 2.3502
     }
   ],
   "losers": [
@@ -50,41 +50,41 @@
       "symbol": "ASTS",
       "name": "AST SpaceMobile",
       "sector": "industrials",
-      "price": 28.56,
+      "price": 27.83,
       "currency": "USD",
-      "changePercent": -5.1793
+      "changePercent": -2.556
     },
     {
-      "symbol": "USO",
-      "name": "United States Oil Fund",
-      "sector": "energy",
-      "price": 137.47,
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "sector": "ai-compute",
+      "price": 160.61,
       "currency": "USD",
-      "changePercent": -3.5907
+      "changePercent": -2.4122
     },
     {
-      "symbol": "CECO",
-      "name": "CECO Environmental",
+      "symbol": "SKHY",
+      "name": "SK hynix ADR",
+      "sector": "ai-compute",
+      "price": 124.43,
+      "currency": "USD",
+      "changePercent": -2.4002
+    },
+    {
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
       "sector": "industrials",
-      "price": 64.6,
+      "price": 56.44,
       "currency": "USD",
-      "changePercent": -2.6082
+      "changePercent": -1.6639
     },
     {
-      "symbol": "GSG",
-      "name": "iShares S&P GSCI Commodity Trust",
-      "sector": "energy",
-      "price": 32.08,
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "sector": "ai-compute",
+      "price": 184.79,
       "currency": "USD",
-      "changePercent": -1.4742
-    },
-    {
-      "symbol": "LYB",
-      "name": "LyondellBasell Industries",
-      "sector": "materials",
-      "price": 46.8,
-      "currency": "USD",
-      "changePercent": -1.0362
+      "changePercent": -1.4979
     }
   ],
   "sources": [
