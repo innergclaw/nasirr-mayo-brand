@@ -1,48 +1,48 @@
 {
-  "marketDate": "2026-12-24",
-  "generatedAt": "2026-12-25T00:05:11.877477Z",
+  "marketDate": "2026-12-28",
+  "generatedAt": "2026-12-28T23:29:58.791210Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "sector": "ai-compute",
-      "price": 13.74,
+      "symbol": "OLN",
+      "name": "Olin Corporation",
+      "sector": "materials",
+      "price": 15.14,
       "currency": "USD",
-      "changePercent": 8.6166
+      "changePercent": 3.3447
     },
     {
       "symbol": "ZCSH",
       "name": "The Zcash ETF",
       "sector": "core-funds",
-      "price": 20.85,
+      "price": 21.53,
       "currency": "USD",
-      "changePercent": 7.6963
+      "changePercent": 3.2614
     },
     {
-      "symbol": "MSTR",
-      "name": "Strategy",
-      "sector": "platforms",
-      "price": 65.9,
+      "symbol": "CUE",
+      "name": "Cue Biopharma",
+      "sector": "industrials",
+      "price": 6.21,
       "currency": "USD",
-      "changePercent": 7.3115
+      "changePercent": 2.6446
     },
     {
-      "symbol": "ANT",
-      "name": "Anthropic",
+      "symbol": "IREN",
+      "name": "IREN Limited",
       "sector": "ai-compute",
-      "price": 157.05,
+      "price": 13.97,
       "currency": "USD",
-      "changePercent": 2.7075
+      "changePercent": 1.6739
     },
     {
       "symbol": "CRWV",
       "name": "CoreWeave",
       "sector": "ai-compute",
-      "price": 57.05,
+      "price": 57.79,
       "currency": "USD",
-      "changePercent": 2.3502
+      "changePercent": 1.2971
     }
   ],
   "losers": [
@@ -50,41 +50,41 @@
       "symbol": "ASTS",
       "name": "AST SpaceMobile",
       "sector": "industrials",
-      "price": 27.83,
+      "price": 26.5,
       "currency": "USD",
-      "changePercent": -2.556
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "sector": "ai-compute",
-      "price": 160.61,
-      "currency": "USD",
-      "changePercent": -2.4122
-    },
-    {
-      "symbol": "SKHY",
-      "name": "SK hynix ADR",
-      "sector": "ai-compute",
-      "price": 124.43,
-      "currency": "USD",
-      "changePercent": -2.4002
+      "changePercent": -4.779
     },
     {
       "symbol": "RKLB",
       "name": "Rocket Lab",
       "sector": "industrials",
-      "price": 56.44,
+      "price": 54.205,
       "currency": "USD",
-      "changePercent": -1.6639
+      "changePercent": -3.96
     },
     {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "sector": "ai-compute",
-      "price": 184.79,
+      "symbol": "HOOD",
+      "name": "Robinhood Markets",
+      "sector": "platforms",
+      "price": 73.83,
       "currency": "USD",
-      "changePercent": -1.4979
+      "changePercent": -3.6665
+    },
+    {
+      "symbol": "PURR",
+      "name": "Hyperliquid Strategies",
+      "sector": "platforms",
+      "price": 8.16,
+      "currency": "USD",
+      "changePercent": -3.5461
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "sector": "platforms",
+      "price": 63.6,
+      "currency": "USD",
+      "changePercent": -3.4901
     }
   ],
   "sources": [
