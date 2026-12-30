@@ -1,6 +1,6 @@
 {
   "marketDate": "2026-12-29",
-  "generatedAt": "2026-12-29T21:09:31.124005Z",
+  "generatedAt": "2026-12-30T01:23:03.571860Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
@@ -16,33 +16,33 @@
       "symbol": "ZCSH",
       "name": "The Zcash ETF",
       "sector": "core-funds",
-      "price": 22.71,
+      "price": 22.7,
       "currency": "USD",
-      "changePercent": 5.4807
+      "changePercent": 5.4343
     },
     {
       "symbol": "LYB",
       "name": "LyondellBasell Industries",
       "sector": "materials",
-      "price": 48.405,
+      "price": 48.41,
       "currency": "USD",
-      "changePercent": 1.9482
+      "changePercent": 1.9587
     },
     {
       "symbol": "CORN",
       "name": "Teucrium Corn Fund",
       "sector": "materials",
-      "price": 16.98,
+      "price": 16.96,
       "currency": "USD",
-      "changePercent": 1.555
+      "changePercent": 1.4354
     },
     {
       "symbol": "COP",
       "name": "ConocoPhillips",
       "sector": "energy",
-      "price": 139.57,
+      "price": 139.56,
       "currency": "USD",
-      "changePercent": 1.4096
+      "changePercent": 1.4023
     }
   ],
   "losers": [
@@ -84,7 +84,7 @@
       "sector": "ai-compute",
       "price": 150.34,
       "currency": "USD",
-      "changePercent": -2.478
+      "changePercent": -2.4779
     }
   ],
   "sources": [
