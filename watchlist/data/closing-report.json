@@ -1,90 +1,90 @@
 {
-  "marketDate": "2026-12-29",
-  "generatedAt": "2026-12-30T02:52:51.781674Z",
+  "marketDate": "2026-12-30",
+  "generatedAt": "2026-12-31T01:08:14.991253Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
     {
-      "symbol": "CUE",
-      "name": "Cue Biopharma",
-      "sector": "industrials",
-      "price": 6.63,
-      "currency": "USD",
-      "changePercent": 6.7633
-    },
-    {
       "symbol": "ZCSH",
       "name": "The Zcash ETF",
       "sector": "core-funds",
-      "price": 22.7,
+      "price": 25.45,
       "currency": "USD",
-      "changePercent": 5.4343
+      "changePercent": 12.1145
     },
     {
-      "symbol": "LYB",
-      "name": "LyondellBasell Industries",
-      "sector": "materials",
-      "price": 48.41,
+      "symbol": "CUE",
+      "name": "Cue Biopharma",
+      "sector": "industrials",
+      "price": 7.34,
       "currency": "USD",
-      "changePercent": 1.9587
+      "changePercent": 10.7089
     },
     {
-      "symbol": "CORN",
-      "name": "Teucrium Corn Fund",
-      "sector": "materials",
-      "price": 16.96,
+      "symbol": "NET",
+      "name": "Cloudflare",
+      "sector": "platforms",
+      "price": 417.01,
       "currency": "USD",
-      "changePercent": 1.4354
+      "changePercent": 4.8976
     },
     {
-      "symbol": "COP",
-      "name": "ConocoPhillips",
-      "sector": "energy",
-      "price": 139.56,
+      "symbol": "ALGT",
+      "name": "Allegiant Travel",
+      "sector": "industrials",
+      "price": 85.6,
       "currency": "USD",
-      "changePercent": 1.4023
+      "changePercent": 3.745
+    },
+    {
+      "symbol": "CIBR",
+      "name": "First Trust NASDAQ Cybersecurity ETF",
+      "sector": "platforms",
+      "price": 124.3,
+      "currency": "USD",
+      "changePercent": 3.0338
     }
   ],
   "losers": [
     {
-      "symbol": "PURR",
-      "name": "Hyperliquid Strategies",
-      "sector": "platforms",
-      "price": 7.47,
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "sector": "ai-compute",
+      "price": 13.04,
       "currency": "USD",
-      "changePercent": -8.4559
+      "changePercent": -7.6487
     },
     {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "sector": "ai-compute",
-      "price": 179.79,
+      "symbol": "OLN",
+      "name": "Olin Corporation",
+      "sector": "materials",
+      "price": 13.88,
       "currency": "USD",
-      "changePercent": -3.9173
+      "changePercent": -7.2193
     },
     {
-      "symbol": "SKHY",
-      "name": "SK hynix ADR",
-      "sector": "ai-compute",
-      "price": 117.32,
+      "symbol": "ASTS",
+      "name": "AST SpaceMobile",
+      "sector": "industrials",
+      "price": 25.19,
       "currency": "USD",
-      "changePercent": -3.4244
+      "changePercent": -4.8357
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "sector": "ai-compute",
+      "price": 53.82,
+      "currency": "USD",
+      "changePercent": -4.6759
     },
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
       "sector": "ai-compute",
-      "price": 38.97,
+      "price": 37.69,
       "currency": "USD",
-      "changePercent": -2.5019
-    },
-    {
-      "symbol": "ANT",
-      "name": "Anthropic",
-      "sector": "ai-compute",
-      "price": 150.34,
-      "currency": "USD",
-      "changePercent": -2.478
+      "changePercent": -3.2846
     }
   ],
   "sources": [
