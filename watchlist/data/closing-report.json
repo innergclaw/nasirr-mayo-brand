@@ -1,6 +1,6 @@
 {
-  "marketDate": "2026-12-30",
-  "generatedAt": "2026-12-31T01:08:14.991253Z",
+  "marketDate": "2026-12-31",
+  "generatedAt": "2027-01-01T01:27:17.031274Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
@@ -8,83 +8,83 @@
       "symbol": "ZCSH",
       "name": "The Zcash ETF",
       "sector": "core-funds",
-      "price": 25.45,
+      "price": 27.61,
       "currency": "USD",
-      "changePercent": 12.1145
-    },
-    {
-      "symbol": "CUE",
-      "name": "Cue Biopharma",
-      "sector": "industrials",
-      "price": 7.34,
-      "currency": "USD",
-      "changePercent": 10.7089
-    },
-    {
-      "symbol": "NET",
-      "name": "Cloudflare",
-      "sector": "platforms",
-      "price": 417.01,
-      "currency": "USD",
-      "changePercent": 4.8976
-    },
-    {
-      "symbol": "ALGT",
-      "name": "Allegiant Travel",
-      "sector": "industrials",
-      "price": 85.6,
-      "currency": "USD",
-      "changePercent": 3.745
-    },
-    {
-      "symbol": "CIBR",
-      "name": "First Trust NASDAQ Cybersecurity ETF",
-      "sector": "platforms",
-      "price": 124.3,
-      "currency": "USD",
-      "changePercent": 3.0338
-    }
-  ],
-  "losers": [
-    {
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "sector": "ai-compute",
-      "price": 13.04,
-      "currency": "USD",
-      "changePercent": -7.6487
+      "changePercent": 8.4872
     },
     {
       "symbol": "OLN",
       "name": "Olin Corporation",
       "sector": "materials",
-      "price": 13.88,
+      "price": 14.71,
       "currency": "USD",
-      "changePercent": -7.2193
+      "changePercent": 5.9798
     },
     {
-      "symbol": "ASTS",
-      "name": "AST SpaceMobile",
-      "sector": "industrials",
-      "price": 25.19,
+      "symbol": "USO",
+      "name": "United States Oil Fund",
+      "sector": "energy",
+      "price": 136.25,
       "currency": "USD",
-      "changePercent": -4.8357
+      "changePercent": 4.5584
+    },
+    {
+      "symbol": "PURR",
+      "name": "Hyperliquid Strategies",
+      "sector": "platforms",
+      "price": 7.96,
+      "currency": "USD",
+      "changePercent": 4.0523
+    },
+    {
+      "symbol": "GSG",
+      "name": "iShares S&P GSCI Commodity Trust",
+      "sector": "energy",
+      "price": 31.75,
+      "currency": "USD",
+      "changePercent": 2.9841
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "CUE",
+      "name": "Cue Biopharma",
+      "sector": "industrials",
+      "price": 6.67,
+      "currency": "USD",
+      "changePercent": -9.1281
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "sector": "ai-compute",
+      "price": 144.7,
+      "currency": "USD",
+      "changePercent": -5.653
+    },
+    {
+      "symbol": "ALGT",
+      "name": "Allegiant Travel",
+      "sector": "industrials",
+      "price": 80.98,
+      "currency": "USD",
+      "changePercent": -5.3972
     },
     {
       "symbol": "CRWV",
       "name": "CoreWeave",
       "sector": "ai-compute",
-      "price": 53.82,
+      "price": 51.57,
       "currency": "USD",
-      "changePercent": -4.6759
+      "changePercent": -4.1806
     },
     {
-      "symbol": "DRAM",
-      "name": "Roundhill Memory ETF",
+      "symbol": "IREN",
+      "name": "IREN Limited",
       "sector": "ai-compute",
-      "price": 37.69,
+      "price": 12.63,
       "currency": "USD",
-      "changePercent": -3.2846
+      "changePercent": -3.1442
     }
   ],
   "sources": [
